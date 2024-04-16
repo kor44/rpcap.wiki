@@ -38,6 +38,7 @@ The following list contains the message types for the defined messages.
 The Payload Length defines the length of the payload in octets, not including the Common Header.
 
 ## RPCAP_MSG_ERROR
+[[images/messages/RPCAP_MSG_ERROR.png]]
 
 ## RPCAP_MSG_FINDALLIF_REQ
 
