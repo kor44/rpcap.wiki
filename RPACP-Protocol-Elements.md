@@ -39,6 +39,9 @@ The Payload Length defines the length of the payload in octets, not including th
 
 ## RPCAP_MSG_ERROR
 [[images/messages/RPCAP_MSG_ERROR.png]]
+Error Description: variable length.
+
+Optional Error Description can be any information to assist in identification of the error.
 
 ## RPCAP_MSG_FINDALLIF_REQ
 [[images/messages/RPCAP_MSG_FINDALLIF_REQ.png]]
