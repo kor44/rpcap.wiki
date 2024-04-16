@@ -45,7 +45,7 @@ Error Description: variable length.
 Optional Error Description can be any information to assist in identification of the error.
 
 ## RPCAP_MSG_FINDALLIF_REQ
-[[images/messages/RPCAP_MSG_FINDALLIF_REQ.png]]
+Client sends this request to server to get list of all available interfaces. There are no any parameters. Payload length should be 0.
 
 ## RPCAP_MSG_OPEN_REQ
 [[images/messages/RPCAP_MSG_OPEN_REQ.png]]
