@@ -1,5 +1,6 @@
 # RPACP Protocol Elements
 The general RPCAP message format includes a Common Message Header followed by zero or more parameters as defined by the Message Type.
+
 [[images/messages/RPCAP_Message.png]]
 
 ## Common Message Header
