@@ -41,29 +41,56 @@ The Payload Length defines the length of the payload in octets, not including th
 [[images/messages/RPCAP_MSG_ERROR.png]]
 
 ## RPCAP_MSG_FINDALLIF_REQ
+[[images/messages/RPCAP_MSG_FINDALLIF_REQ.png]]
 
 ## RPCAP_MSG_OPEN_REQ
+[[images/messages/RPCAP_MSG_OPEN_REQ.png]]
 
 ## RPCAP_MSG_STARTCAP_REQ
+[[images/messages/RPCAP_MSG_STARTCAP_REQ.png]]
 
 ## RPCAP_MSG_UPDATEFILTER_REQ
+[[images/messages/RPCAP_MSG_UPDATEFILTER_REQ.png]]
 
 ## RPCAP_MSG_CLOSE
+[[images/messages/RPCAP_MSG_CLOSE.png]]
 
 ## RPCAP_MSG_PACKET
+[[images/messages/RPCAP_MSG_PACKET.png]]
 
 ## RPCAP_MSG_AUTH_REQ
+[[images/messages/RPCAP_MSG_AUTH_REQ.png]]
 
 ## RPCAP_MSG_STATS_REQ
+[[images/messages/RPCAP_MSG_STATS_REQ.png]]
 
 ## RPACP_MSG_ENDCAP_REQ
+[[images/messages/RPACP_MSG_ENDCAP_REQ.png]]
+
 ## RPCAP_MSG_SETSAMPLING_REQ
+[[images/messages/RPCAP_MSG_SETSAMPLING_REQ.png]]
+
 ## RPCAP_MSG_FINDALLIF_REPLY
+[[images/messages/RPCAP_MSG_FINDALLIF_REPLY.png]]
+
 ## RPCAP_MSG_OPEN_REPLY
+[[images/messages/RPCAP_MSG_OPEN_REPLY.png]]
+
 ## RPCAP_MSG_STARTCAP_REPLY
+[[images/messages/RPCAP_MSG_STARTCAP_REPLY.png]]
+
 ## RPCAP_MSG_UPDATEFILTER_REPLY
+[[images/messages/RPCAP_MSG_UPDATEFILTER_REPLY.png]]
+
 ## RPCAP_MSG_AUTH_REPLY
+[[images/messages/RPCAP_MSG_AUTH_REPLY.png]]
+
 ## RPCAP_MSG_STATS_REPLY
+[[images/messages/RPCAP_MSG_STATS_REPLY.png]]
+
 ## RPACP_MSG_ENDCAP_REPLY
+[[images/messages/RPACP_MSG_ENDCAP_REPLY.png]]
+
 ## RPCAP_MSG_SETSAMPLING_REPLY
+[[images/messages/RPCAP_MSG_SETSAMPLING_REPLY.png]]
 
