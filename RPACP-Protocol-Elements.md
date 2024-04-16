@@ -11,3 +11,26 @@ The protocol messages require a message header that contains the protocol versio
 Message Type: 8 bits (unsigned integer)
 
 The following list contains the message types for the defined messages.
+
+| MessageType | Name | Description | 
+| --- | --- | --- |
+| 1 | RPCAP_MSG_ERROR | Message that keeps an error notification |
+| 2  | RPCAP_MSG_FINDALLIF_REQ | Request to list all the remote interfaces |
+| 3  | RPCAP_MSG_OPEN_REQ | Request to open a remote device |
+| 4  | RPCAP_MSG_STARTCAP_REQ | Request to start a capture on a remote device |
+| 5  | RPCAP_MSG_UPDATEFILTER_REQ | Send a compiled filter into the remote device |
+| 6  | RPCAP_MSG_CLOSE | Close the connection with the remote peer |
+| 7  | RPCAP_MSG_PACKET | This is a 'data' message, which carries a network packet |
+| 8  | RPCAP_MSG_AUTH_REQ | Message that keeps the authentication parameters |
+| 9  | RPCAP_MSG_STATS_REQ | It requires to have network statistics |
+| 10 | RPACP_MSG_ENDCAP_REQ | Stops the current capture, keeping the device open |
+| 11 | RPCAP_MSG_SETSAMPLING_REQ | Set sampling parameters |
+| 130| RPCAP_MSG_FINDALLIF_REPLY | Keeps the list of all the remote interfaces |
+| 131| RPCAP_MSG_OPEN_REPLY | The remote device has been opened correctly |
+| 132| RPCAP_MSG_STARTCAP_REPLY | The capture is starting correctly |
+| 133| RPCAP_MSG_UPDATEFILTER_REPLY | The filter has been applied correctly on the remote device |
+| 136| RPCAP_MSG_AUTH_REPLY | Sends a message that says 'ok, authorization successful' |
+| 137| RPCAP_MSG_STATS_REPLY | Message that keeps the network statistics |
+| 138| RPACP_MSG_ENDCAP_REPLY | Confirms that the capture stopped succesfully |
+| 139| RPCAP_MSG_SETSAMPLING_REPLY | Confirms that the set sampling succesfully |
+
