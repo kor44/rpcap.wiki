@@ -34,3 +34,35 @@ The following list contains the message types for the defined messages.
 | 138| RPACP_MSG_ENDCAP_REPLY | Confirms that the capture stopped succesfully |
 | 139| RPCAP_MSG_SETSAMPLING_REPLY | Confirms that the set sampling succesfully |
 
+### Payload length
+The Payload Length defines the length of the payload in octets, not including the Common Header.
+
+## RPCAP_MSG_ERROR
+
+## RPCAP_MSG_FINDALLIF_REQ
+
+## RPCAP_MSG_OPEN_REQ
+
+## RPCAP_MSG_STARTCAP_REQ
+
+## RPCAP_MSG_UPDATEFILTER_REQ
+
+## RPCAP_MSG_CLOSE
+
+## RPCAP_MSG_PACKET
+
+## RPCAP_MSG_AUTH_REQ
+
+## RPCAP_MSG_STATS_REQ
+
+## RPACP_MSG_ENDCAP_REQ
+## RPCAP_MSG_SETSAMPLING_REQ
+## RPCAP_MSG_FINDALLIF_REPLY
+## RPCAP_MSG_OPEN_REPLY
+## RPCAP_MSG_STARTCAP_REPLY
+## RPCAP_MSG_UPDATEFILTER_REPLY
+## RPCAP_MSG_AUTH_REPLY
+## RPCAP_MSG_STATS_REPLY
+## RPACP_MSG_ENDCAP_REPLY
+## RPCAP_MSG_SETSAMPLING_REPLY
+
