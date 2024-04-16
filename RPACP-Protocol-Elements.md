@@ -84,6 +84,8 @@ This PDU contains single captured packet
 [[images/messages/RPCAP_MSG_SETSAMPLING_REQ.png]]
 
 ## RPCAP_MSG_FINDALLIF_REPLY
+Server returns list of available interfaces. In case of error server replies RPCAP_MSG_ERROR
+
 [[images/messages/RPCAP_MSG_FINDALLIF_REPLY.png]]
 
 ## RPCAP_MSG_OPEN_REPLY
@@ -93,7 +95,7 @@ This PDU contains single captured packet
 [[images/messages/RPCAP_MSG_STARTCAP_REPLY.png]]
 
 ## RPCAP_MSG_UPDATEFILTER_REPLY
-[[images/messages/RPCAP_MSG_UPDATEFILTER_REPLY.png]]
+Indicate successfully set capture filter. In case of error server replies RPCAP_MSG_ERROR
 
 ## RPCAP_MSG_AUTH_REPLY
 [[images/messages/RPCAP_MSG_AUTH_REPLY.png]]
@@ -102,8 +104,8 @@ This PDU contains single captured packet
 [[images/messages/RPCAP_MSG_STATS_REPLY.png]]
 
 ## RPACP_MSG_ENDCAP_REPLY
-[[images/messages/RPACP_MSG_ENDCAP_REPLY.png]]
+Indicate successfully stoping capture. In case of error server replies RPCAP_MSG_ERROR
 
 ## RPCAP_MSG_SETSAMPLING_REPLY
-[[images/messages/RPCAP_MSG_SETSAMPLING_REPLY.png]]
+Indicate successfully set sampling. In case of error server replies RPCAP_MSG_ERROR
 
