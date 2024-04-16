@@ -54,12 +54,21 @@ Client sends this request to server to get list of all available interfaces. The
 [[images/messages/RPCAP_MSG_STARTCAP_REQ.png]]
 
 ## RPCAP_MSG_UPDATEFILTER_REQ
+Set capture filter in BPF format
+
 [[images/messages/RPCAP_MSG_UPDATEFILTER_REQ.png]]
 
+### BPF Filter Item
+Format of single BPF filter item. More description can be found [here](https://docs.kernel.org/networking/filter.html)
+
+[[images/messages/BPF_Filter_Item.png]]
+
 ## RPCAP_MSG_CLOSE
-[[images/messages/RPCAP_MSG_CLOSE.png]]
+Message inicates to close current connection
 
 ## RPCAP_MSG_PACKET
+This PDU contains single captured packet
+
 [[images/messages/RPCAP_MSG_PACKET.png]]
 
 ## RPCAP_MSG_AUTH_REQ
