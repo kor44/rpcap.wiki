@@ -1,4 +1,4 @@
-## Get list of interfaces
+# Get list of interfaces
 
 
 ```mermaid
